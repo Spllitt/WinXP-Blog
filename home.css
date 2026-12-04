@@ -1,8 +1,98 @@
+*{
+    box-sizing: border-box;
+}
+
 body{
+    margin: 0;
+}
+
+#home{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.areadetrabalho{
   display: flex;
   width: 100vw;
-  height: 100vh;
-  overflow: hidden;
-  background: url(images/WALLPAPER-HOME.jpg);
+  background: #5c7ddb url(images/WALLPAPER-HOME.jpg) no-repeat center;
   background-size: cover;
+  overflow: hidden;
+}
+
+.barradetarefas{
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100vw;
+  height: 45px;
+  background: linear-gradient(
+    to bottom, #245edb 0%, #0c8dea 9%, 
+    #245edb 18%, #245edb 92%, #333 100%
+  );
+}
+
+#start{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 180px;
+  border: none;
+  background: linear-gradient(
+    to bottom, #3d973d 0%, #6faf72 9%,
+    #3d973d 18%, #3d973d 92%, #333 100%
+  );
+  color: white;
+  text-shadow: 2px 2px 8px #003d00;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+  cursor: pointer;
+}
+
+#start:hover{
+  background: linear-gradient(
+    to bottom, #3d973d 0%, #6faf72 9%,
+    #3d973d 18%, #37d437 92%, #333 100%
+  );
+}
+
+.areadenot{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 250px;
+  background: linear-gradient(
+    to bottom, #0fadf4 0%, #0fadf4 9%,
+    #108ae5 18%, #108ae5 92%, #666 100%
+  );
+}
+
+.icon{
+  width: 25px;
+  height: 25px;
+  background: yellow;
+}
+
+#volume{
+  margin-left: 10px;
+  background: url(images/volumeICON.png);
+  background-size: cover;
+}
+
+#patch-log{
+  margin-left: 10px;
+  background: url(images/patchlogICONplaceholder.png);
+  background-size: cover;
+}
+
+#timer{
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  margin-right: 15px;
 }
