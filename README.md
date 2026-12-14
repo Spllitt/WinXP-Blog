@@ -1,7 +1,7 @@
 # Blog with the Windows XP aesthetic (WIP)
 
 I've gotten really inspired by seeing other people's blogs (Like [Nor's](https://scratch.mit.edu/projects/1146158457) one!) and wanted to try it out doing my own, but with the Windows XP aesthetic.
-I used [Lucas Melo's](https://github.com/lucasgmelo/xp) project as a reference for the "login" page, it has a great work and you should give it a look!
+I used [Lucas Melo's](https://github.com/lucasgmelo/xp) project as a reference for the "login" page, it has a great work and you should give it a look! I also used [programacaoweb](https://www.youtube.com/@programacaoweb) project as reference for the home page.
 
 ## About it
 
