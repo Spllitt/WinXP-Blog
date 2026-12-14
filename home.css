@@ -1,20 +1,21 @@
 *{
-    box-sizing: border-box;
+	box-sizing: border-box;
 }
 
 body{
-    margin: 0;
+	margin: 0;
 }
 
 #home{
-    display: flex;
-    width: 100vw;
-    height: 100vh;
-    overflow: hidden;
+	display: flex;
+	width: 100vw;
+	height: 100vh;
+	overflow: hidden;
 }
 
 .areadetrabalho{
   display: flex;
+  flex-flow: column;
   width: 100vw;
   background: #5c7ddb url(images/WALLPAPER-HOME.jpg) no-repeat center;
   background-size: cover;
@@ -73,20 +74,21 @@ body{
 }
 
 .icon{
-  width: 25px;
-  height: 25px;
-  background: yellow;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
 }
 
 #volume{
   margin-left: 10px;
+  margin-top: 5px;
   background: url(images/volumeICON.png);
   background-size: cover;
 }
 
 #patch-log{
   margin-left: 10px;
-  background: url(images/patchlogICONplaceholder.png);
+  background: url(images/placeholderinternetICON.png);
   background-size: cover;
 }
 
@@ -95,4 +97,29 @@ body{
   font-size: 18px;
   font-weight: bold;
   margin-right: 15px;
+}
+
+.desktop-icon{
+  width: 100px;
+  height: 100px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid red;
+}
+
+.desktop-icon img{
+  max-width: 80%;
+}
+
+.desktop-icon span{
+  color: white;
+  justify-content: center;
+  font-size: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-shadow: 2px 2px 8px black;
+  cursor: context-menu;
+}
+
+.desktop-icon.SELECTED span{
+  background: #004E98;
 }
